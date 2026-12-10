@@ -7,7 +7,7 @@ Permainan simulasi pemilik perniagaan berlatarkan Malaysia. Mulakan dengan modal
 ## Cara bermain
 
 Buka `index.html` dalam pelayar, atau main terus di GitHub Pages:
-`https://<nama-pengguna>.github.io/<nama-repo>/`
+`https://iymaaannn.github.io/empayarniaga/`
 
 - Satu fail HTML sahaja, tiada pemasangan.
 - Permainan disimpan dalam pelayar (localStorage). Gunakan **Simpan → Muat turun fail simpanan** untuk sandaran atau untuk berpindah peranti.
