@@ -21,5 +21,19 @@ Buka `index.html` dalam pelayar, atau main terus di GitHub Pages:
 - 15 misi wajib, 40+ krisis dan drama pekerja berasaskan Akta Kerja 1955
 - Agensi kreatif dengan krew produksi, projek besar (iklan, program TV, drama, filem) dan kerjasama stesen TV
 - Cukai individu dan korporat, penukaran entiti SSM dan IPO Bursa Malaysia
+- **Bab 2: Empayar** selepas IPO: cawangan di 7 negara, konglomerat, ambil alih pesaing, harga saham & lembaga pengarah, yayasan, gelaran Tan Sri, bersara dengan legasi
+- Tajaan sukan (sekolah hingga pasukan kebangsaan) dan majlis VVIP
+- Dewan Kemasyhuran dan bintang prestij untuk permainan seterusnya
+
+## Log kemas kini
+
+**13 Disember 2026**
+- Bab 2: Empayar, Dewan Kemasyhuran & bintang prestij
+- Tab Tajaan: tajaan sukan, kedudukan logo, majlis VVIP
+- Agensi kreatif: sinopsis projek, pitch berbilang & paparan grid, agensi kerajaan, jemputan juri, majlis anugerah
+- Tindakan untuk cek tendang, 14 naik taraf baharu ikut kategori
+- UI lebih kemas, bahasa lebih mudah, nama pekerja yang berhenti
+- Notis "Apa yang baharu" di skrin utama (boleh tick "Jangan tunjuk lagi")
+- Simpanan lama serasi sepenuhnya
 
 > Nota: Angka yuran, cukai dan undang-undang dipermudahkan untuk permainan. Bukan nasihat kewangan atau undang-undang.
