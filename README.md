@@ -27,6 +27,12 @@ Buka `index.html` dalam pelayar, atau main terus di GitHub Pages:
 
 ## Log kemas kini
 
+**14 Disember 2026**
+- Prospek: klien organik di atas, kemudian ikut bajet tertinggi; kontrak bulanan ikut tempoh tamat
+- Klien tidak lagi menghantar projek yang sama sebelum projek semasa siap
+- Tajuk program dalam sinopsis ditebalkan
+- Paparan wang yang klien masih hutang (Kewangan) lebih mudah difahami
+
 **13 Disember 2026**
 - Bab 2: Empayar, Dewan Kemasyhuran & bintang prestij
 - Tab Tajaan: tajaan sukan, kedudukan logo, majlis VVIP
